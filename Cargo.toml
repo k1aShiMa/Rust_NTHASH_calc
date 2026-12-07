@@ -1,0 +1,9 @@
+[package]
+name = "golden_gmsa_calc"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+md4 = "0.10"
+base64 = "0.21"
+hex = "0.4"
